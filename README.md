@@ -1,5 +1,7 @@
 # satellite-health-monitor
 
+![tests](https://github.com/difepare/satellite-health-monitor/actions/workflows/tests.yml/badge.svg)
+
 Motor de alertas para telemetría de un satélite, sobre **datos simulados**. Lee un CSV con una muestra por minuto, detecta problemas con tres tipos de reglas (umbrales, tendencias y combinaciones) y recomienda una acción.
 
 > Los datos no son de ningún satélite real. Son una hora sintética con cuatro fases (normal, carga de trabajo, enlace degradado, doble estrés y recuperación) para ejercitar y probar las reglas. Los umbrales son ilustrativos, no de una misión real.
